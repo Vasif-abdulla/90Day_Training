@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>form</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <h1>Contact Us</h1>
+  <form action="" method="post">
+    <label for="full_name">Full Name:</label><br>
+            <input type="text" id="full_name" name="name" required>
+    <br>        
+    <label for="email_address">Email Address:</label><br>
+            <input type="email" id="email_address" name="email" required>  
+    <br>         
+    <label for="phone">Phone Number (10 digits):</label><br>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="e.g:9876543210">     
+    <br>       
+    <label for="message">Your Message:</label><br>
+            <textarea id="message" name="message" rows="5" cols="40" minlength="10" required></textarea>     
+    <br>
+    <button type="submit">submit</button>              
+  </form>
+</body>
+</html>

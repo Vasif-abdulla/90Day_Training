@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    transition: 0.3s;
+  }
+  
+  .container {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    border-radius: 8px;
+    text-align: center;
+  }
+  
+  input {
+    width: 70%;
+    padding: 8px;
+  }
+  
+  button {
+    padding: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  li {
+    background: #eee;
+    padding: 8px;
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  /* DARK MODE */
+  .dark {
+    background: #121212;
+    color: white;
+  }
+  
+  .dark .container {
+    background: #1f1f1f;
+  }
+  
+  .dark li {
+    background: #333;
+  }
+  
